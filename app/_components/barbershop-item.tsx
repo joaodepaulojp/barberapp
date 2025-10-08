@@ -12,7 +12,7 @@ interface BarberShopItemProps {
 
 const BarberShopItem = ({ barberShop }: BarberShopItemProps) => {
   return (
-    <Card className="min-w-[167px] rounded-2xl p-0">
+    <Card className="min-w-[167px] rounded-2xl p-0 lg:min-h-[295px] lg:min-w-[220px]">
       <CardContent className="p-0 px-1 pt-1">
         <div className="relative h-[159px] w-full">
           <Image
