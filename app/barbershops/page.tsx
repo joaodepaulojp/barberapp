@@ -2,6 +2,7 @@ import { db } from "../_lib/prisma"
 import BarberShopItem from "../_components/barbershop-item"
 import Header from "../_components/header"
 import Search from "../_components/search"
+import HeaderWithSearch from "../_components/headerWithSearch"
 
 interface BarbershopsPageProps {
   searchParams: {
@@ -40,8 +41,13 @@ const BarbershopsPage = async ({ searchParams }: BarbershopsPageProps) => {
 
   return (
     <div>
-      <Header />
-      <div className="my-6 px-5">
+      <div className="hidden lg:block">
+        <HeaderWithSearch />
+      </div>
+      <div className="lg:hidden">
+        <Header />
+      </div>
+      <div className="my-6 px-5 lg:hidden">
         <Search />
       </div>
       <div className="px-5">
@@ -49,7 +55,7 @@ const BarbershopsPage = async ({ searchParams }: BarbershopsPageProps) => {
           Resultados para &quot;{searchParams?.title || searchParams?.service}
           &quot;
         </h2>
-        <div className="grid grid-cols-2 gap-4">
+        <div className="grid grid-cols-2 gap-4 lg:flex">
           {barbershops.map((barbershop) => (
             <BarberShopItem key={barbershop.id} barberShop={barbershop} />
           ))}
