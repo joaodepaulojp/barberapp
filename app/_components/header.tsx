@@ -19,10 +19,10 @@ const header = () => {
           Desenvolved by{" "}
           <span className="font-bold text-gray-400">João de Paulo</span>
           <br />
-          <Link href="https://joaodepaulo.site" className="hover:underline">
+          <Link href="https://joaodepaulo.vercel.app" className="hover:underline">
             Acesse:{" "}
             <span className="font-bold text-gray-400">
-              www.joaodepaulo.site
+              joaodepaulo.vercel.app
             </span>
           </Link>
         </p>
